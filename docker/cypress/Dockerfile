@@ -1,4 +1,4 @@
-FROM cypress/included:16.2.0@sha256:c196ed896aec24c7ea8fc1d4185b210493e311339b6c09d0153f9b8dfc6a6058
+FROM cypress/included:16.5.0@sha256:160c5b9f08a50d3d57dcb979d06ddb21dab0d2e0cc1c30095a4926eba70679ef
 
 WORKDIR /root
 
